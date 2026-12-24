@@ -1,6 +1,24 @@
-# Linux
+<!-- cabecera:inicio -->
+<h1><img src="../../assets/banners/linux.svg" alt="Linux" width="100%"></h1>
 
-[← Volver al índice](../../README.md)
+<details>
+<summary><b>Menú de la documentación</b></summary>
+<br>
+
+**[Inicio](../../README.md)**
+
+| Sección | Documentos |
+|---|---|
+| Lenguajes | [Java](../../lenguajes/java/README.md) · [JavaScript](../../lenguajes/javascript/README.md) · [PHP](../../lenguajes/php/README.md) |
+| Frameworks | [Spring Boot](../../frameworks/spring-boot/README.md) · [Angular](../../frameworks/angular/README.md) · [Laravel](../../frameworks/laravel/README.md) |
+| Bases de datos | [MySQL](../../bases-de-datos/mysql/README.md) · [PostgreSQL](../../bases-de-datos/postgresql/README.md) |
+| Herramientas | [Git](../../herramientas/git/README.md) · [Docker](../../herramientas/docker/README.md) · [Dockerfile](../../herramientas/docker/dockerfile.md) · [Docker Compose](../../herramientas/docker/docker-compose.md) |
+| Sistemas | **Linux** · [Windows](../windows/README.md) |
+
+</details>
+
+Relacionado: [Windows](../windows/README.md)
+<!-- cabecera:fin -->
 
 Referencia de comandos de terminal y administración. Los paquetes usan `apt` (Debian y Ubuntu), con las equivalencias de otras distribuciones. Algunos comandos requieren instalar un paquete adicional.
 

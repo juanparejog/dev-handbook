@@ -1,6 +1,24 @@
-# PHP
+<!-- cabecera:inicio -->
+<h1><img src="../../assets/banners/php.svg" alt="PHP" width="100%"></h1>
 
-[← Volver al índice](../../README.md) · Framework: [Laravel](../../frameworks/laravel/README.md)
+<details>
+<summary><b>Menú de la documentación</b></summary>
+<br>
+
+**[Inicio](../../README.md)**
+
+| Sección | Documentos |
+|---|---|
+| Lenguajes | [Java](../java/README.md) · [JavaScript](../javascript/README.md) · **PHP** |
+| Frameworks | [Spring Boot](../../frameworks/spring-boot/README.md) · [Angular](../../frameworks/angular/README.md) · [Laravel](../../frameworks/laravel/README.md) |
+| Bases de datos | [MySQL](../../bases-de-datos/mysql/README.md) · [PostgreSQL](../../bases-de-datos/postgresql/README.md) |
+| Herramientas | [Git](../../herramientas/git/README.md) · [Docker](../../herramientas/docker/README.md) · [Dockerfile](../../herramientas/docker/dockerfile.md) · [Docker Compose](../../herramientas/docker/docker-compose.md) |
+| Sistemas | [Linux](../../sistemas/linux/README.md) · [Windows](../../sistemas/windows/README.md) |
+
+</details>
+
+Relacionado: [Laravel](../../frameworks/laravel/README.md)
+<!-- cabecera:fin -->
 
 Lenguaje de servidor de tipado dinámico, pensado para la web. Referencia: PHP 8.3.
 

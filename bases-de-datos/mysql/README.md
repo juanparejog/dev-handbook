@@ -1,6 +1,24 @@
-# MySQL
+<!-- cabecera:inicio -->
+<h1><img src="../../assets/banners/mysql.svg" alt="MySQL" width="100%"></h1>
 
-[← Volver al índice](../../README.md)
+<details>
+<summary><b>Menú de la documentación</b></summary>
+<br>
+
+**[Inicio](../../README.md)**
+
+| Sección | Documentos |
+|---|---|
+| Lenguajes | [Java](../../lenguajes/java/README.md) · [JavaScript](../../lenguajes/javascript/README.md) · [PHP](../../lenguajes/php/README.md) |
+| Frameworks | [Spring Boot](../../frameworks/spring-boot/README.md) · [Angular](../../frameworks/angular/README.md) · [Laravel](../../frameworks/laravel/README.md) |
+| Bases de datos | **MySQL** · [PostgreSQL](../postgresql/README.md) |
+| Herramientas | [Git](../../herramientas/git/README.md) · [Docker](../../herramientas/docker/README.md) · [Dockerfile](../../herramientas/docker/dockerfile.md) · [Docker Compose](../../herramientas/docker/docker-compose.md) |
+| Sistemas | [Linux](../../sistemas/linux/README.md) · [Windows](../../sistemas/windows/README.md) |
+
+</details>
+
+Relacionado: [PostgreSQL](../postgresql/README.md)
+<!-- cabecera:fin -->
 
 Base de datos relacional muy usada en web. Los ejemplos son para MySQL 8. Casi todo el SQL de esta página vale también para [PostgreSQL](../postgresql/README.md).
 

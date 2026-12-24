@@ -1,6 +1,24 @@
-# Angular
+<!-- cabecera:inicio -->
+<h1><img src="../../assets/banners/angular.svg" alt="Angular" width="100%"></h1>
 
-[← Volver al índice](../../README.md) · Lenguaje: [JavaScript](../../lenguajes/javascript/README.md)
+<details>
+<summary><b>Menú de la documentación</b></summary>
+<br>
+
+**[Inicio](../../README.md)**
+
+| Sección | Documentos |
+|---|---|
+| Lenguajes | [Java](../../lenguajes/java/README.md) · [JavaScript](../../lenguajes/javascript/README.md) · [PHP](../../lenguajes/php/README.md) |
+| Frameworks | [Spring Boot](../spring-boot/README.md) · **Angular** · [Laravel](../laravel/README.md) |
+| Bases de datos | [MySQL](../../bases-de-datos/mysql/README.md) · [PostgreSQL](../../bases-de-datos/postgresql/README.md) |
+| Herramientas | [Git](../../herramientas/git/README.md) · [Docker](../../herramientas/docker/README.md) · [Dockerfile](../../herramientas/docker/dockerfile.md) · [Docker Compose](../../herramientas/docker/docker-compose.md) |
+| Sistemas | [Linux](../../sistemas/linux/README.md) · [Windows](../../sistemas/windows/README.md) |
+
+</details>
+
+Relacionado: [JavaScript](../../lenguajes/javascript/README.md)
+<!-- cabecera:fin -->
 
 Framework de TypeScript para aplicaciones web de una sola página (SPA). Referencia: Angular 22, con componentes standalone, signals y el control de flujo `@if` y `@for`.
 

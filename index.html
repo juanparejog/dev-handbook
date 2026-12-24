@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>dev-handbook</title>
+<meta name="description" content="Documentación de lenguajes, frameworks, bases de datos, herramientas y sistemas.">
+<script>try{const t=localStorage.getItem('tema');if(t)document.documentElement.dataset.tema=t}catch{}</script>
+<link rel="icon" href="assets/icono.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/web.css">
+</head>
+<body>
+<a class="saltar" href="#principal">Ir al contenido</a>
+<header class="barra">
+  <a class="marca" href="#/">dev-handbook</a>
+  <nav class="menu" aria-label="Documentación"></nav>
+  <div class="acciones">
+    <button class="buscar" type="button"><span>Buscar</span><kbd>Ctrl K</kbd></button>
+    <button class="tema" type="button" aria-label="Cambiar entre tema claro y oscuro"><svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><circle cx="10" cy="10" r="7.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M10 2.5a7.5 7.5 0 0 1 0 15z" fill="currentColor"/></svg></button>
+    <button class="abrir-cajon" type="button" aria-expanded="false" aria-controls="cajon">Menú</button>
+  </div>
+  <div class="progreso" aria-hidden="true"></div>
+</header>
+<nav id="cajon" class="cajon" aria-label="Todos los documentos" hidden></nav>
+<main id="principal" tabindex="-1"><p class="aviso">Cargando la documentación...</p></main>
+<footer class="pie">Juan Parejo García. Desarrollo web y ciberseguridad.</footer>
+<dialog class="buscador" aria-label="Buscar en la documentación">
+  <input type="search" placeholder="Busca un comando o concepto" aria-label="Buscar" autocomplete="off" spellcheck="false">
+  <div class="resultados"></div>
+</dialog>
+<script src="assets/vendor/marked.js"></script>
+<script src="assets/vendor/highlight.js"></script>
+<script src="assets/web.js"></script>
+</body>
+</html>

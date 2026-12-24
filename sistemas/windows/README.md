@@ -1,6 +1,24 @@
-# Windows
+<!-- cabecera:inicio -->
+<h1><img src="../../assets/banners/windows.svg" alt="Windows" width="100%"></h1>
 
-[← Volver al índice](../../README.md)
+<details>
+<summary><b>Menú de la documentación</b></summary>
+<br>
+
+**[Inicio](../../README.md)**
+
+| Sección | Documentos |
+|---|---|
+| Lenguajes | [Java](../../lenguajes/java/README.md) · [JavaScript](../../lenguajes/javascript/README.md) · [PHP](../../lenguajes/php/README.md) |
+| Frameworks | [Spring Boot](../../frameworks/spring-boot/README.md) · [Angular](../../frameworks/angular/README.md) · [Laravel](../../frameworks/laravel/README.md) |
+| Bases de datos | [MySQL](../../bases-de-datos/mysql/README.md) · [PostgreSQL](../../bases-de-datos/postgresql/README.md) |
+| Herramientas | [Git](../../herramientas/git/README.md) · [Docker](../../herramientas/docker/README.md) · [Dockerfile](../../herramientas/docker/dockerfile.md) · [Docker Compose](../../herramientas/docker/docker-compose.md) |
+| Sistemas | [Linux](../linux/README.md) · **Windows** |
+
+</details>
+
+Relacionado: [Linux](../linux/README.md)
+<!-- cabecera:fin -->
 
 Referencia de comandos de PowerShell y del símbolo del sistema (CMD). Los marcados con `[Admin]` necesitan abrir la terminal como administrador.
 

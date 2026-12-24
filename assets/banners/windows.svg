@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 260" role="img" aria-label="Windows">
+<style>
+.f{animation:f 5s ease-in-out infinite}
+.b{transform-origin:260px 0;animation:b .9s cubic-bezier(.2,.8,.2,1) both}
+.t{animation:t .7s .45s ease-out both}
+@keyframes f{50%{transform:translateY(-9px)}}
+@keyframes b{from{transform:scaleX(0)}}
+@keyframes t{from{opacity:0;transform:translateX(-24px)}}
+@media (prefers-reduced-motion:reduce){.f,.b,.t{animation:none}}
+</style>
+<rect width="262" height="260" fill="#f4f5f7"/>
+<rect class="b" x="260" width="940" height="260" fill="#0067c0"/>
+<g class="f"><svg x="58" y="58" width="144" height="144" viewBox="0 0 128 128"><path fill="#0078d4" d="M67.328 67.331h60.669V128H67.328zm-67.325 0h60.669V128H.003zM67.328 0h60.669v60.669H67.328zM.003 0h60.669v60.669H.003z"/></svg></g>
+<g class="t" fill="#ffffff" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif">
+<text x="316" y="142" font-size="88" font-weight="700" letter-spacing="-2.5">Windows</text>
+<text x="320" y="194" font-size="30">PowerShell, CMD y WSL</text>
+</g>
+</svg>

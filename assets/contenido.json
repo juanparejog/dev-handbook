@@ -1,0 +1,29 @@
+{
+  "categorias": [
+    { "nombre": "Lenguajes", "temas": [
+      { "id": "java", "nombre": "Java", "ruta": "lenguajes/java/README.md", "logo": "java", "color": "#a63c06", "texto": "#ffffff", "enlace": "#a63c06", "desc": "Tipos, POO, colecciones y streams", "rel": "spring-boot" },
+      { "id": "javascript", "nombre": "JavaScript", "ruta": "lenguajes/javascript/README.md", "logo": "javascript", "color": "#f0db4f", "texto": "#1c1b10", "enlace": "#7a6500", "desc": "Tipos, POO, asincronía y DOM", "rel": "angular" },
+      { "id": "php", "nombre": "PHP", "ruta": "lenguajes/php/README.md", "logo": "php", "color": "#4f5b93", "texto": "#ffffff", "enlace": "#4f5b93", "desc": "Tipos, POO, formularios y PDO", "rel": "laravel" }
+    ] },
+    { "nombre": "Frameworks", "temas": [
+      { "id": "spring-boot", "nombre": "Spring Boot", "ruta": "frameworks/spring-boot/README.md", "logo": "spring-boot", "color": "#77bc1f", "texto": "#10200a", "enlace": "#3d6b08", "desc": "API REST, JPA y seguridad", "rel": "java" },
+      { "id": "angular", "nombre": "Angular", "ruta": "frameworks/angular/README.md", "logo": "angular", "color": "#a50fb5", "texto": "#ffffff", "enlace": "#a50fb5", "desc": "Componentes, signals y rutas", "rel": "javascript" },
+      { "id": "laravel", "nombre": "Laravel", "ruta": "frameworks/laravel/README.md", "logo": "laravel", "color": "#c9291a", "texto": "#ffffff", "enlace": "#c9291a", "desc": "MVC, Eloquent y migraciones", "rel": "php" }
+    ] },
+    { "nombre": "Bases de datos", "temas": [
+      { "id": "mysql", "nombre": "MySQL", "ruta": "bases-de-datos/mysql/README.md", "logo": "mysql", "color": "#00618a", "texto": "#ffffff", "enlace": "#00618a", "desc": "Consultas, joins e índices", "rel": "postgresql" },
+      { "id": "postgresql", "nombre": "PostgreSQL", "ruta": "bases-de-datos/postgresql/README.md", "logo": "postgresql", "color": "#336791", "texto": "#ffffff", "enlace": "#336791", "desc": "psql, JSONB y ventanas", "rel": "mysql" }
+    ] },
+    { "nombre": "Herramientas", "temas": [
+      { "id": "git", "nombre": "Git", "ruta": "herramientas/git/README.md", "logo": "git", "color": "#f34f29", "texto": "#1d0500", "enlace": "#b8300f", "desc": "Ramas, historial y remotos" },
+      { "id": "docker", "nombre": "Docker", "ruta": "herramientas/docker/README.md", "logo": "docker", "color": "#1db4e8", "texto": "#00202b", "enlace": "#04688c", "desc": "Contenedores, imágenes y redes" },
+      { "id": "dockerfile", "nombre": "Dockerfile", "ruta": "herramientas/docker/dockerfile.md", "logo": "docker", "color": "#1db4e8", "texto": "#00202b", "enlace": "#04688c", "desc": "Instrucciones y multi-stage", "rel": "docker-compose" },
+      { "id": "docker-compose", "nombre": "Docker Compose", "ruta": "herramientas/docker/docker-compose.md", "logo": "docker", "color": "#1db4e8", "texto": "#00202b", "enlace": "#04688c", "desc": "Servicios y comandos", "rel": "docker" }
+    ] },
+    { "nombre": "Sistemas", "temas": [
+      { "id": "linux", "nombre": "Linux", "ruta": "sistemas/linux/README.md", "logo": "linux", "color": "#333a42", "texto": "#ffffff", "enlace": "#333a42", "desc": "Comandos y scripts de Bash", "rel": "windows" },
+      { "id": "windows", "nombre": "Windows", "ruta": "sistemas/windows/README.md", "logo": "windows", "color": "#0067c0", "texto": "#ffffff", "enlace": "#0067c0", "desc": "PowerShell, CMD y WSL", "rel": "linux" }
+    ] }
+  ],
+  "proximos": ["Python", "Bastionado", "Puesta en producción segura", "Hacking ético", "Gestión de incidentes", "Análisis forense"]
+}

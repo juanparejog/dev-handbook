@@ -1,6 +1,24 @@
-# PostgreSQL
+<!-- cabecera:inicio -->
+<h1><img src="../../assets/banners/postgresql.svg" alt="PostgreSQL" width="100%"></h1>
 
-[← Volver al índice](../../README.md)
+<details>
+<summary><b>Menú de la documentación</b></summary>
+<br>
+
+**[Inicio](../../README.md)**
+
+| Sección | Documentos |
+|---|---|
+| Lenguajes | [Java](../../lenguajes/java/README.md) · [JavaScript](../../lenguajes/javascript/README.md) · [PHP](../../lenguajes/php/README.md) |
+| Frameworks | [Spring Boot](../../frameworks/spring-boot/README.md) · [Angular](../../frameworks/angular/README.md) · [Laravel](../../frameworks/laravel/README.md) |
+| Bases de datos | [MySQL](../mysql/README.md) · **PostgreSQL** |
+| Herramientas | [Git](../../herramientas/git/README.md) · [Docker](../../herramientas/docker/README.md) · [Dockerfile](../../herramientas/docker/dockerfile.md) · [Docker Compose](../../herramientas/docker/docker-compose.md) |
+| Sistemas | [Linux](../../sistemas/linux/README.md) · [Windows](../../sistemas/windows/README.md) |
+
+</details>
+
+Relacionado: [MySQL](../mysql/README.md)
+<!-- cabecera:fin -->
 
 Base de datos relacional muy fiel al estándar SQL, con tipos avanzados y extensiones. El SQL común (CRUD, joins, agrupaciones) está en [MySQL](../mysql/README.md); aquí va lo propio de Postgres.
 

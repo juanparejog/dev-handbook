@@ -1,6 +1,24 @@
-# Java
+<!-- cabecera:inicio -->
+<h1><img src="../../assets/banners/java.svg" alt="Java" width="100%"></h1>
 
-[← Volver al índice](../../README.md) · Framework: [Spring Boot](../../frameworks/spring-boot/README.md)
+<details>
+<summary><b>Menú de la documentación</b></summary>
+<br>
+
+**[Inicio](../../README.md)**
+
+| Sección | Documentos |
+|---|---|
+| Lenguajes | **Java** · [JavaScript](../javascript/README.md) · [PHP](../php/README.md) |
+| Frameworks | [Spring Boot](../../frameworks/spring-boot/README.md) · [Angular](../../frameworks/angular/README.md) · [Laravel](../../frameworks/laravel/README.md) |
+| Bases de datos | [MySQL](../../bases-de-datos/mysql/README.md) · [PostgreSQL](../../bases-de-datos/postgresql/README.md) |
+| Herramientas | [Git](../../herramientas/git/README.md) · [Docker](../../herramientas/docker/README.md) · [Dockerfile](../../herramientas/docker/dockerfile.md) · [Docker Compose](../../herramientas/docker/docker-compose.md) |
+| Sistemas | [Linux](../../sistemas/linux/README.md) · [Windows](../../sistemas/windows/README.md) |
+
+</details>
+
+Relacionado: [Spring Boot](../../frameworks/spring-boot/README.md)
+<!-- cabecera:fin -->
 
 Lenguaje compilado a bytecode, con tipado estático y orientado a objetos. El bytecode se ejecuta sobre la JVM, por lo que funciona en cualquier sistema que la tenga. Referencia: Java 21.
 

@@ -1,6 +1,24 @@
-# Laravel
+<!-- cabecera:inicio -->
+<h1><img src="../../assets/banners/laravel.svg" alt="Laravel" width="100%"></h1>
 
-[← Volver al índice](../../README.md) · Lenguaje: [PHP](../../lenguajes/php/README.md)
+<details>
+<summary><b>Menú de la documentación</b></summary>
+<br>
+
+**[Inicio](../../README.md)**
+
+| Sección | Documentos |
+|---|---|
+| Lenguajes | [Java](../../lenguajes/java/README.md) · [JavaScript](../../lenguajes/javascript/README.md) · [PHP](../../lenguajes/php/README.md) |
+| Frameworks | [Spring Boot](../spring-boot/README.md) · [Angular](../angular/README.md) · **Laravel** |
+| Bases de datos | [MySQL](../../bases-de-datos/mysql/README.md) · [PostgreSQL](../../bases-de-datos/postgresql/README.md) |
+| Herramientas | [Git](../../herramientas/git/README.md) · [Docker](../../herramientas/docker/README.md) · [Dockerfile](../../herramientas/docker/dockerfile.md) · [Docker Compose](../../herramientas/docker/docker-compose.md) |
+| Sistemas | [Linux](../../sistemas/linux/README.md) · [Windows](../../sistemas/windows/README.md) |
+
+</details>
+
+Relacionado: [PHP](../../lenguajes/php/README.md)
+<!-- cabecera:fin -->
 
 Framework de PHP con arquitectura MVC. Incluye ORM, migraciones, plantillas, validación y autenticación. Referencia: Laravel 13, que requiere PHP 8.3 o superior.
 

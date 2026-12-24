@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" role="img" aria-label="dev-handbook">
+<style>
+.s{transform-origin:0 260px;animation:s .7s cubic-bezier(.2,.8,.2,1) both}
+@keyframes s{from{transform:scaleY(0)}}
+@media (prefers-reduced-motion:reduce){.s{animation:none}}
+</style>
+<rect width="1200" height="260" fill="#1b2130"/>
+<text x="56" y="112" font-size="84" font-weight="700" letter-spacing="-2.5" fill="#fff" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif">dev-handbook</text>
+<text x="60" y="160" font-size="28" fill="#d5d9e2" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif">Lenguajes, frameworks, bases de datos, herramientas y sistemas</text>
+<rect class="s" style="animation-delay:0ms" x="0.0" y="200" width="101.0" height="60" fill="#a63c06"/><rect class="s" style="animation-delay:60ms" x="100.0" y="200" width="101.0" height="60" fill="#f0db4f"/><rect class="s" style="animation-delay:120ms" x="200.0" y="200" width="101.0" height="60" fill="#4f5b93"/><rect class="s" style="animation-delay:180ms" x="300.0" y="200" width="101.0" height="60" fill="#77bc1f"/><rect class="s" style="animation-delay:240ms" x="400.0" y="200" width="101.0" height="60" fill="#a50fb5"/><rect class="s" style="animation-delay:300ms" x="500.0" y="200" width="101.0" height="60" fill="#c9291a"/><rect class="s" style="animation-delay:360ms" x="600.0" y="200" width="101.0" height="60" fill="#00618a"/><rect class="s" style="animation-delay:420ms" x="700.0" y="200" width="101.0" height="60" fill="#336791"/><rect class="s" style="animation-delay:480ms" x="800.0" y="200" width="101.0" height="60" fill="#f34f29"/><rect class="s" style="animation-delay:540ms" x="900.0" y="200" width="101.0" height="60" fill="#1db4e8"/><rect class="s" style="animation-delay:600ms" x="1000.0" y="200" width="101.0" height="60" fill="#333a42"/><rect class="s" style="animation-delay:660ms" x="1100.0" y="200" width="101.0" height="60" fill="#0067c0"/>
+</svg>

@@ -1,6 +1,22 @@
-# Git
+<!-- cabecera:inicio -->
+<h1><img src="../../assets/banners/git.svg" alt="Git" width="100%"></h1>
 
-[← Volver al índice](../../README.md)
+<details>
+<summary><b>Menú de la documentación</b></summary>
+<br>
+
+**[Inicio](../../README.md)**
+
+| Sección | Documentos |
+|---|---|
+| Lenguajes | [Java](../../lenguajes/java/README.md) · [JavaScript](../../lenguajes/javascript/README.md) · [PHP](../../lenguajes/php/README.md) |
+| Frameworks | [Spring Boot](../../frameworks/spring-boot/README.md) · [Angular](../../frameworks/angular/README.md) · [Laravel](../../frameworks/laravel/README.md) |
+| Bases de datos | [MySQL](../../bases-de-datos/mysql/README.md) · [PostgreSQL](../../bases-de-datos/postgresql/README.md) |
+| Herramientas | **Git** · [Docker](../docker/README.md) · [Dockerfile](../docker/dockerfile.md) · [Docker Compose](../docker/docker-compose.md) |
+| Sistemas | [Linux](../../sistemas/linux/README.md) · [Windows](../../sistemas/windows/README.md) |
+
+</details>
+<!-- cabecera:fin -->
 
 Sistema de control de versiones distribuido. Guarda el historial del proyecto y permite trabajar en paralelo con ramas. Los comandos marcados como *destructivos* pueden perder trabajo sin guardar.
 
